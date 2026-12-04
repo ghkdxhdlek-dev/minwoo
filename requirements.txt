@@ -1,8 +1,0 @@
-discord.py[voice]
-aiohttp
-PyNaCl
-yt-dlp
-discord-ext-voice-recv
-edge-tts
-groq
-python-dotenv
